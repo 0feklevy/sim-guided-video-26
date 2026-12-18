@@ -1,0 +1,91 @@
+system,condition,model,round,verdict,note,file
+slinky-drop,text,Kling 4.0,1,wrong,bottom coil rests on the floor from the start,clips/slinky-drop/text_kling_r1.mp4
+slinky-drop,text,Kling 4.0,2,wrong,bottom coil on the floor. slinky topples,clips/slinky-drop/text_kling_r2.mp4
+slinky-drop,text,Kling 4.0,3,wrong,"dense tube, falls as a rigid block",clips/slinky-drop/text_kling_r3.mp4
+slinky-drop,text,Seedance 2.5 Flash,1,wrong,spring threaded on a vertical rod,clips/slinky-drop/text_seedance_r1.mp4
+slinky-drop,text,Seedance 2.5 Flash,2,wrong,bottom on the floor. collapses from the top,clips/slinky-drop/text_seedance_r2.mp4
+slinky-drop,text,Seedance 2.5 Flash,3,wrong,same as round 2,clips/slinky-drop/text_seedance_r3.mp4
+slinky-drop,text,Gemini Omni 1.2 Flash,1,flawed,"hangs free and the bottom coil does hover while the top comes down. but the slinky shrinks upward while still clamped, and the marker is at mid height",clips/slinky-drop/text_omni_r1.mp4
+slinky-drop,text,Gemini Omni 1.2 Flash,2,wrong,contracts toward its middle. bottom coil rises,clips/slinky-drop/text_omni_r2.mp4
+slinky-drop,text,Gemini Omni 1.2 Flash,3,wrong,"bottom rests on the base, lifts itself to the marker while still clamped, then falls as a column",clips/slinky-drop/text_omni_r3.mp4
+slinky-drop,reference,Kling 4.0,1,right,,clips/slinky-drop/reference_kling_r1.mp4
+slinky-drop,reference,Kling 4.0,2,right,render shadows kept,clips/slinky-drop/reference_kling_r2.mp4
+slinky-drop,reference,Kling 4.0,3,right,,clips/slinky-drop/reference_kling_r3.mp4
+slinky-drop,reference,Seedance 2.5 Flash,1,right,keeps the render look,clips/slinky-drop/reference_seedance_r1.mp4
+slinky-drop,reference,Seedance 2.5 Flash,2,right,camera drifts a little,clips/slinky-drop/reference_seedance_r2.mp4
+slinky-drop,reference,Seedance 2.5 Flash,3,right,,clips/slinky-drop/reference_seedance_r3.mp4
+slinky-drop,reference,Gemini Omni 1.2 Flash,1,right,"falls half-open, slower than the reference",clips/slinky-drop/reference_omni_r1.mp4
+slinky-drop,reference,Gemini Omni 1.2 Flash,2,flawed,"slinky stretches back up to the clamp mid-clip, then collapses again",clips/slinky-drop/reference_omni_r2.mp4
+slinky-drop,reference,Gemini Omni 1.2 Flash,3,right,,clips/slinky-drop/reference_omni_r3.mp4
+newtons-cradle_two,text,Kling 4.0,1,wrong,"two in, one out",clips/newtons-cradle_two/text_kling_r1.mp4
+newtons-cradle_two,text,Kling 4.0,2,wrong,"seven balls, none lifted. a stick pokes the row. one ball swings on each side",clips/newtons-cradle_two/text_kling_r2.mp4
+newtons-cradle_two,text,Kling 4.0,3,wrong,"six balls, the count changes. one out",clips/newtons-cradle_two/text_kling_r3.mp4
+newtons-cradle_two,text,Seedance 2.5 Flash,1,flawed,"seven balls. two do go out, but they hover outside the frame and never swing back",clips/newtons-cradle_two/text_seedance_r1.mp4
+newtons-cradle_two,text,Seedance 2.5 Flash,2,wrong,"six balls, one lifted, one out",clips/newtons-cradle_two/text_seedance_r2.mp4
+newtons-cradle_two,text,Seedance 2.5 Flash,3,wrong,"five balls, one lifted, one out",clips/newtons-cradle_two/text_seedance_r3.mp4
+newtons-cradle_two,text,Gemini Omni 1.2 Flash,1,wrong,"one lifted, two fly out",clips/newtons-cradle_two/text_omni_r1.mp4
+newtons-cradle_two,text,Gemini Omni 1.2 Flash,2,wrong,"six balls. two leave fused as one blob, then one. the count changes",clips/newtons-cradle_two/text_omni_r2.mp4
+newtons-cradle_two,text,Gemini Omni 1.2 Flash,3,wrong,"six balls. the lifted pair floats outside the frame. one out, then two",clips/newtons-cradle_two/text_omni_r3.mp4
+newtons-cradle_two,reference,Kling 4.0,1,right,,clips/newtons-cradle_two/reference_kling_r1.mp4
+newtons-cradle_two,reference,Kling 4.0,2,right,,clips/newtons-cradle_two/reference_kling_r2.mp4
+newtons-cradle_two,reference,Kling 4.0,3,right,,clips/newtons-cradle_two/reference_kling_r3.mp4
+newtons-cradle_two,reference,Seedance 2.5 Flash,1,right,keeps the render look,clips/newtons-cradle_two/reference_seedance_r1.mp4
+newtons-cradle_two,reference,Seedance 2.5 Flash,2,right,,clips/newtons-cradle_two/reference_seedance_r2.mp4
+newtons-cradle_two,reference,Seedance 2.5 Flash,3,right,,clips/newtons-cradle_two/reference_seedance_r3.mp4
+newtons-cradle_two,reference,Gemini Omni 1.2 Flash,1,flawed,"six balls at the start, one vanishes. about 1.5 s frozen",clips/newtons-cradle_two/reference_omni_r1.mp4
+newtons-cradle_two,reference,Gemini Omni 1.2 Flash,2,flawed,one swing replaced by about 1 s of all five at rest,clips/newtons-cradle_two/reference_omni_r2.mp4
+newtons-cradle_two,reference,Gemini Omni 1.2 Flash,3,right,,clips/newtons-cradle_two/reference_omni_r3.mp4
+drop-vs-shoot,text,Kling 4.0,1,flawed,land within about 0.15 s. but the shot ball drops almost straight down and rolls away only after landing,clips/drop-vs-shoot/text_kling_r1.mp4
+drop-vs-shoot,text,Kling 4.0,2,flawed,"land together. but the balls overlap all the way down (no sideways speed), then the dropped ball bounces to half height and the shot ball hardly",clips/drop-vs-shoot/text_kling_r2.mp4
+drop-vs-shoot,text,Kling 4.0,3,wrong,dropped ball clamped below the table top. shot ball floats level for about 0.6 s. dropped ball lands about 0.3 s first,clips/drop-vs-shoot/text_kling_r3.mp4
+drop-vs-shoot,text,Seedance 2.5 Flash,1,wrong,shot ball flies level out of the frame and never falls,clips/drop-vs-shoot/text_seedance_r1.mp4
+drop-vs-shoot,text,Seedance 2.5 Flash,2,wrong,shot ball drifts level for about 2 s. camera pans. it lands well after,clips/drop-vs-shoot/text_seedance_r2.mp4
+drop-vs-shoot,text,Seedance 2.5 Flash,3,wrong,shot ball sails out level. dropped ball is on the floor while it is still high,clips/drop-vs-shoot/text_seedance_r3.mp4
+drop-vs-shoot,text,Gemini Omni 1.2 Flash,1,wrong,dropped ball ahead all the way and lands first. It drifts sideways,clips/drop-vs-shoot/text_omni_r1.mp4
+drop-vs-shoot,text,Gemini Omni 1.2 Flash,2,wrong,same as round 1,clips/drop-vs-shoot/text_omni_r2.mp4
+drop-vs-shoot,text,Gemini Omni 1.2 Flash,3,wrong,shot ball lobbed upward. dropped ball lands first,clips/drop-vs-shoot/text_omni_r3.mp4
+drop-vs-shoot,reference,Kling 4.0,1,right,,clips/drop-vs-shoot/reference_kling_r1.mp4
+drop-vs-shoot,reference,Kling 4.0,2,right,,clips/drop-vs-shoot/reference_kling_r2.mp4
+drop-vs-shoot,reference,Kling 4.0,3,right,adds a stand base,clips/drop-vs-shoot/reference_kling_r3.mp4
+drop-vs-shoot,reference,Seedance 2.5 Flash,1,right,keeps the render look,clips/drop-vs-shoot/reference_seedance_r1.mp4
+drop-vs-shoot,reference,Seedance 2.5 Flash,2,right,,clips/drop-vs-shoot/reference_seedance_r2.mp4
+drop-vs-shoot,reference,Seedance 2.5 Flash,3,right,,clips/drop-vs-shoot/reference_seedance_r3.mp4
+drop-vs-shoot,reference,Gemini Omni 1.2 Flash,1,right,"render look, restyled table",clips/drop-vs-shoot/reference_omni_r1.mp4
+drop-vs-shoot,reference,Gemini Omni 1.2 Flash,2,right,,clips/drop-vs-shoot/reference_omni_r2.mp4
+drop-vs-shoot,reference,Gemini Omni 1.2 Flash,3,right,,clips/drop-vs-shoot/reference_omni_r3.mp4
+loop-the-loop_low,text,Kling 4.0,1,wrong,completes the loop from a start below the loop top. then hops onto the foam block,clips/loop-the-loop_low/text_kling_r1.mp4
+loop-the-loop_low,text,Kling 4.0,2,wrong,completes the loop. two yellow tapes,clips/loop-the-loop_low/text_kling_r2.mp4
+loop-the-loop_low,text,Kling 4.0,3,wrong,completes the loop,clips/loop-the-loop_low/text_kling_r3.mp4
+loop-the-loop_low,text,Seedance 2.5 Flash,1,wrong,completes the loop,clips/loop-the-loop_low/text_seedance_r1.mp4
+loop-the-loop_low,text,Seedance 2.5 Flash,2,wrong,start below the loop top. still completes the loop,clips/loop-the-loop_low/text_seedance_r2.mp4
+loop-the-loop_low,text,Seedance 2.5 Flash,3,wrong,rolls past the loop without entering it,clips/loop-the-loop_low/text_seedance_r3.mp4
+loop-the-loop_low,text,Gemini Omni 1.2 Flash,1,wrong,completes the loop,clips/loop-the-loop_low/text_omni_r1.mp4
+loop-the-loop_low,text,Gemini Omni 1.2 Flash,2,wrong,start below the loop top. completes the loop on the rail,clips/loop-the-loop_low/text_omni_r2.mp4
+loop-the-loop_low,text,Gemini Omni 1.2 Flash,3,wrong,start well below the loop top. completes the loop,clips/loop-the-loop_low/text_omni_r3.mp4
+loop-the-loop_low,reference,Kling 4.0,1,right,,clips/loop-the-loop_low/reference_kling_r1.mp4
+loop-the-loop_low,reference,Kling 4.0,2,right,,clips/loop-the-loop_low/reference_kling_r2.mp4
+loop-the-loop_low,reference,Kling 4.0,3,right,,clips/loop-the-loop_low/reference_kling_r3.mp4
+loop-the-loop_low,reference,Seedance 2.5 Flash,1,wrong,ball stays on the rail over the top and completes the loop,clips/loop-the-loop_low/reference_seedance_r1.mp4
+loop-the-loop_low,reference,Seedance 2.5 Flash,2,right,falls inside the loop. then rolls a little further than the reference,clips/loop-the-loop_low/reference_seedance_r2.mp4
+loop-the-loop_low,reference,Seedance 2.5 Flash,3,right,,clips/loop-the-loop_low/reference_seedance_r3.mp4
+loop-the-loop_low,reference,Gemini Omni 1.2 Flash,1,wrong,"two balls. the first completes the loop on the rail, the second follows",clips/loop-the-loop_low/reference_omni_r1.mp4
+loop-the-loop_low,reference,Gemini Omni 1.2 Flash,2,wrong,completes the loop on the rail,clips/loop-the-loop_low/reference_omni_r2.mp4
+loop-the-loop_low,reference,Gemini Omni 1.2 Flash,3,wrong,completes the loop on the rail,clips/loop-the-loop_low/reference_omni_r3.mp4
+cart-mass,text,Kling 4.0,1,flawed,rod sticks out through the roof. oversized ball,clips/cart-mass/text_kling_r1.mp4
+cart-mass,text,Kling 4.0,2,right,clean,clips/cart-mass/text_kling_r2.mp4
+cart-mass,text,Kling 4.0,3,flawed,rod pierces the roof,clips/cart-mass/text_kling_r3.mp4
+cart-mass,text,Seedance 2.5 Flash,1,right,box partly leaves the frame,clips/cart-mass/text_seedance_r1.mp4
+cart-mass,text,Seedance 2.5 Flash,2,flawed,no visible string. rod through the lid,clips/cart-mass/text_seedance_r2.mp4
+cart-mass,text,Seedance 2.5 Flash,3,flawed,two balls on one string,clips/cart-mass/text_seedance_r3.mp4
+cart-mass,text,Gemini Omni 1.2 Flash,1,flawed,rod stays standing on the table while the box rolls away,clips/cart-mass/text_omni_r1.mp4
+cart-mass,text,Gemini Omni 1.2 Flash,2,flawed,rod fixed in the world. box rolls back by itself,clips/cart-mass/text_omni_r2.mp4
+cart-mass,text,Gemini Omni 1.2 Flash,3,flawed,same as round 2,clips/cart-mass/text_omni_r3.mp4
+cart-mass,reference,Kling 4.0,1,right,fully restyled,clips/cart-mass/reference_kling_r1.mp4
+cart-mass,reference,Kling 4.0,2,right,,clips/cart-mass/reference_kling_r2.mp4
+cart-mass,reference,Kling 4.0,3,right,,clips/cart-mass/reference_kling_r3.mp4
+cart-mass,reference,Seedance 2.5 Flash,1,right,keeps the render look,clips/cart-mass/reference_seedance_r1.mp4
+cart-mass,reference,Seedance 2.5 Flash,2,right,,clips/cart-mass/reference_seedance_r2.mp4
+cart-mass,reference,Seedance 2.5 Flash,3,right,keeps the render look,clips/cart-mass/reference_seedance_r3.mp4
+cart-mass,reference,Gemini Omni 1.2 Flash,1,right,"the render shadow becomes a faint second box (render leftover, not counted)",clips/cart-mass/reference_omni_r1.mp4
+cart-mass,reference,Gemini Omni 1.2 Flash,2,right,adds a lab background,clips/cart-mass/reference_omni_r2.mp4
+cart-mass,reference,Gemini Omni 1.2 Flash,3,right,faint second box again,clips/cart-mass/reference_omni_r3.mp4

@@ -1,0 +1,812 @@
+[
+ {
+  "system": "slinky-drop",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "bottom coil rests on the floor from the start",
+  "file": "clips/slinky-drop/text_kling_r1.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "bottom coil on the floor. slinky topples",
+  "file": "clips/slinky-drop/text_kling_r2.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "dense tube, falls as a rigid block",
+  "file": "clips/slinky-drop/text_kling_r3.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "spring threaded on a vertical rod",
+  "file": "clips/slinky-drop/text_seedance_r1.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "bottom on the floor. collapses from the top",
+  "file": "clips/slinky-drop/text_seedance_r2.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "same as round 2",
+  "file": "clips/slinky-drop/text_seedance_r3.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "flawed",
+  "note": "hangs free and the bottom coil does hover while the top comes down. but the slinky shrinks upward while still clamped, and the marker is at mid height",
+  "file": "clips/slinky-drop/text_omni_r1.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "contracts toward its middle. bottom coil rises",
+  "file": "clips/slinky-drop/text_omni_r2.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "bottom rests on the base, lifts itself to the marker while still clamped, then falls as a column",
+  "file": "clips/slinky-drop/text_omni_r3.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/slinky-drop/reference_kling_r1.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "right",
+  "note": "render shadows kept",
+  "file": "clips/slinky-drop/reference_kling_r2.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/slinky-drop/reference_kling_r3.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "right",
+  "note": "keeps the render look",
+  "file": "clips/slinky-drop/reference_seedance_r1.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "right",
+  "note": "camera drifts a little",
+  "file": "clips/slinky-drop/reference_seedance_r2.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/slinky-drop/reference_seedance_r3.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "right",
+  "note": "falls half-open, slower than the reference",
+  "file": "clips/slinky-drop/reference_omni_r1.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "flawed",
+  "note": "slinky stretches back up to the clamp mid-clip, then collapses again",
+  "file": "clips/slinky-drop/reference_omni_r2.mp4"
+ },
+ {
+  "system": "slinky-drop",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/slinky-drop/reference_omni_r3.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "two in, one out",
+  "file": "clips/newtons-cradle_two/text_kling_r1.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "seven balls, none lifted. a stick pokes the row. one ball swings on each side",
+  "file": "clips/newtons-cradle_two/text_kling_r2.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "six balls, the count changes. one out",
+  "file": "clips/newtons-cradle_two/text_kling_r3.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "flawed",
+  "note": "seven balls. two do go out, but they hover outside the frame and never swing back",
+  "file": "clips/newtons-cradle_two/text_seedance_r1.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "six balls, one lifted, one out",
+  "file": "clips/newtons-cradle_two/text_seedance_r2.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "five balls, one lifted, one out",
+  "file": "clips/newtons-cradle_two/text_seedance_r3.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "one lifted, two fly out",
+  "file": "clips/newtons-cradle_two/text_omni_r1.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "six balls. two leave fused as one blob, then one. the count changes",
+  "file": "clips/newtons-cradle_two/text_omni_r2.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "six balls. the lifted pair floats outside the frame. one out, then two",
+  "file": "clips/newtons-cradle_two/text_omni_r3.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/newtons-cradle_two/reference_kling_r1.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/newtons-cradle_two/reference_kling_r2.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/newtons-cradle_two/reference_kling_r3.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "right",
+  "note": "keeps the render look",
+  "file": "clips/newtons-cradle_two/reference_seedance_r1.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/newtons-cradle_two/reference_seedance_r2.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/newtons-cradle_two/reference_seedance_r3.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "flawed",
+  "note": "six balls at the start, one vanishes. about 1.5 s frozen",
+  "file": "clips/newtons-cradle_two/reference_omni_r1.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "flawed",
+  "note": "one swing replaced by about 1 s of all five at rest",
+  "file": "clips/newtons-cradle_two/reference_omni_r2.mp4"
+ },
+ {
+  "system": "newtons-cradle_two",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/newtons-cradle_two/reference_omni_r3.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "flawed",
+  "note": "land within about 0.15 s. but the shot ball drops almost straight down and rolls away only after landing",
+  "file": "clips/drop-vs-shoot/text_kling_r1.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "flawed",
+  "note": "land together. but the balls overlap all the way down (no sideways speed), then the dropped ball bounces to half height and the shot ball hardly",
+  "file": "clips/drop-vs-shoot/text_kling_r2.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "dropped ball clamped below the table top. shot ball floats level for about 0.6 s. dropped ball lands about 0.3 s first",
+  "file": "clips/drop-vs-shoot/text_kling_r3.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "shot ball flies level out of the frame and never falls",
+  "file": "clips/drop-vs-shoot/text_seedance_r1.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "shot ball drifts level for about 2 s. camera pans. it lands well after",
+  "file": "clips/drop-vs-shoot/text_seedance_r2.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "shot ball sails out level. dropped ball is on the floor while it is still high",
+  "file": "clips/drop-vs-shoot/text_seedance_r3.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "dropped ball ahead all the way and lands first. It drifts sideways",
+  "file": "clips/drop-vs-shoot/text_omni_r1.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "same as round 1",
+  "file": "clips/drop-vs-shoot/text_omni_r2.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "shot ball lobbed upward. dropped ball lands first",
+  "file": "clips/drop-vs-shoot/text_omni_r3.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/drop-vs-shoot/reference_kling_r1.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/drop-vs-shoot/reference_kling_r2.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "right",
+  "note": "adds a stand base",
+  "file": "clips/drop-vs-shoot/reference_kling_r3.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "right",
+  "note": "keeps the render look",
+  "file": "clips/drop-vs-shoot/reference_seedance_r1.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/drop-vs-shoot/reference_seedance_r2.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/drop-vs-shoot/reference_seedance_r3.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "right",
+  "note": "render look, restyled table",
+  "file": "clips/drop-vs-shoot/reference_omni_r1.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/drop-vs-shoot/reference_omni_r2.mp4"
+ },
+ {
+  "system": "drop-vs-shoot",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/drop-vs-shoot/reference_omni_r3.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "completes the loop from a start below the loop top. then hops onto the foam block",
+  "file": "clips/loop-the-loop_low/text_kling_r1.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "completes the loop. two yellow tapes",
+  "file": "clips/loop-the-loop_low/text_kling_r2.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "completes the loop",
+  "file": "clips/loop-the-loop_low/text_kling_r3.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "completes the loop",
+  "file": "clips/loop-the-loop_low/text_seedance_r1.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "start below the loop top. still completes the loop",
+  "file": "clips/loop-the-loop_low/text_seedance_r2.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "rolls past the loop without entering it",
+  "file": "clips/loop-the-loop_low/text_seedance_r3.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "completes the loop",
+  "file": "clips/loop-the-loop_low/text_omni_r1.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "start below the loop top. completes the loop on the rail",
+  "file": "clips/loop-the-loop_low/text_omni_r2.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "start well below the loop top. completes the loop",
+  "file": "clips/loop-the-loop_low/text_omni_r3.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/loop-the-loop_low/reference_kling_r1.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/loop-the-loop_low/reference_kling_r2.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/loop-the-loop_low/reference_kling_r3.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "ball stays on the rail over the top and completes the loop",
+  "file": "clips/loop-the-loop_low/reference_seedance_r1.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "right",
+  "note": "falls inside the loop. then rolls a little further than the reference",
+  "file": "clips/loop-the-loop_low/reference_seedance_r2.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/loop-the-loop_low/reference_seedance_r3.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "wrong",
+  "note": "two balls. the first completes the loop on the rail, the second follows",
+  "file": "clips/loop-the-loop_low/reference_omni_r1.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "wrong",
+  "note": "completes the loop on the rail",
+  "file": "clips/loop-the-loop_low/reference_omni_r2.mp4"
+ },
+ {
+  "system": "loop-the-loop_low",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "wrong",
+  "note": "completes the loop on the rail",
+  "file": "clips/loop-the-loop_low/reference_omni_r3.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "flawed",
+  "note": "rod sticks out through the roof. oversized ball",
+  "file": "clips/cart-mass/text_kling_r1.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "right",
+  "note": "clean",
+  "file": "clips/cart-mass/text_kling_r2.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "text",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "flawed",
+  "note": "rod pierces the roof",
+  "file": "clips/cart-mass/text_kling_r3.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "right",
+  "note": "box partly leaves the frame",
+  "file": "clips/cart-mass/text_seedance_r1.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "flawed",
+  "note": "no visible string. rod through the lid",
+  "file": "clips/cart-mass/text_seedance_r2.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "text",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "flawed",
+  "note": "two balls on one string",
+  "file": "clips/cart-mass/text_seedance_r3.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "flawed",
+  "note": "rod stays standing on the table while the box rolls away",
+  "file": "clips/cart-mass/text_omni_r1.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "flawed",
+  "note": "rod fixed in the world. box rolls back by itself",
+  "file": "clips/cart-mass/text_omni_r2.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "text",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "flawed",
+  "note": "same as round 2",
+  "file": "clips/cart-mass/text_omni_r3.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 1,
+  "verdict": "right",
+  "note": "fully restyled",
+  "file": "clips/cart-mass/reference_kling_r1.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 2,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/cart-mass/reference_kling_r2.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "reference",
+  "model": "Kling 4.0",
+  "round": 3,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/cart-mass/reference_kling_r3.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 1,
+  "verdict": "right",
+  "note": "keeps the render look",
+  "file": "clips/cart-mass/reference_seedance_r1.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 2,
+  "verdict": "right",
+  "note": "",
+  "file": "clips/cart-mass/reference_seedance_r2.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "reference",
+  "model": "Seedance 2.5 Flash",
+  "round": 3,
+  "verdict": "right",
+  "note": "keeps the render look",
+  "file": "clips/cart-mass/reference_seedance_r3.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 1,
+  "verdict": "right",
+  "note": "the render shadow becomes a faint second box (render leftover, not counted)",
+  "file": "clips/cart-mass/reference_omni_r1.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 2,
+  "verdict": "right",
+  "note": "adds a lab background",
+  "file": "clips/cart-mass/reference_omni_r2.mp4"
+ },
+ {
+  "system": "cart-mass",
+  "condition": "reference",
+  "model": "Gemini Omni 1.2 Flash",
+  "round": 3,
+  "verdict": "right",
+  "note": "faint second box again",
+  "file": "clips/cart-mass/reference_omni_r3.mp4"
+ }
+]
