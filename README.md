@@ -14,7 +14,7 @@ The study asks whether current video generators film the true outcome of five cl
 ```
 index.html                 results page (open in a browser)
 assets/style.css           page styles
-assets/app.js              playback, filters, copy buttons, synced compare view
+assets/app.js              playback, deep links, copy buttons, synced compare view
 data/scores.json           one record per generated clip
 data/scores.csv            the same table as CSV
 references/<system>.mp4    the 5 simulation renders used as motion references (+ .jpg poster)
@@ -43,3 +43,7 @@ python3 -m http.server 8000
 ```
 
 and visit `http://localhost:8000/`. Videos load only when played (click, or hover with a mouse). Use **Compare** on any round to play the simulation reference, the text-only clip and the with-reference clip side by side in sync, at 1x, 0.5x or 0.25x speed.
+
+## Links to single clips
+
+Every clip has a stable address: `index.html#<system>/<condition>/<model>/r<round>`, for example `#drop-vs-shoot/text/seedance/r1`. Opening it scrolls to the clip and plays it in the Compare view beside the simulation and the other condition of the same round. `#<system>` (for example `#loop-the-loop_low`) opens a system's section.
