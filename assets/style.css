@@ -289,3 +289,7 @@ figure { margin: 0; }
   .links { display: grid; grid-template-columns: 1fr 1fr; max-width: 20rem; margin-inline: auto; }
   .links > * + * { border-inline-start: 0; }
 }
+
+.affil { margin: .5rem 0 0; font-family: var(--sans, system-ui, sans-serif); font-size: .875rem; line-height: 1.5; color: var(--ink-2); }
+.affil a { color: inherit; }
+.authors sup, .affil sup { font-size: .7em; }
