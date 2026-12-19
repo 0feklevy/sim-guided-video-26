@@ -1,175 +1,131 @@
-"""Fig. 1 builder. Usage: python3 build.py out.svg  (stills next to this file)."""
-import base64, os, sys
+"""Fig. 1 builder.  Usage: /usr/bin/python3 strobe.py && python3 build.py out.svg && ./render.sh out.svg ..
+Units: 1700 = 170 mm, so 10 units = 1 mm and 1 pt = 3.528 units."""
+import base64, json, os, sys
 S = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1]
+M = json.load(open(os.path.join(S, 'strobe.json')))
 
 def img(name):
     with open(os.path.join(S, name), 'rb') as f:
         return 'data:image/jpeg;base64,' + base64.b64encode(f.read()).decode()
 
-# Helvetica / Arial advance widths (1/1000 em), regular
+# Helvetica advance widths (1/1000 em); Helvetica Neue runs ~3 % wider, kept as slack
 AFM = dict(zip(' !"#$%&\'()*+,-./0123456789:;<=>?@', [278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278]+[556]*10+[278,278,584,584,584,556,1015]))
 AFM.update(dict(zip('ABCDEFGHIJKLMNOPQRSTUVWXYZ', [667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611])))
 AFM.update(dict(zip('abcdefghijklmnopqrstuvwxyz', [556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500])))
-AFM.update({'\u201c': 333, '\u201d': 333, '\u2019': 222, '\u2026': 1000, '\u2013': 556})
-
-def width(s, size):
-    return sum(AFM.get(c, 556) for c in s) * size / 1000
-
+AFM.update({'\u201c': 333, '\u201d': 333, '\u2019': 222, '\u2026': 1000})
+def width(s, size): return sum(AFM.get(c, 556) for c in s) * size / 1000 * 1.03
 def wrap(s, w, size):
     out, cur = [], ''
     for word in s.split(' '):
         t = (cur + ' ' + word).strip()
-        if width(t, size) <= w or not cur:
-            cur = t
-        else:
-            out.append(cur); cur = word
-    out.append(cur)
-    return out
+        if width(t, size) <= w or not cur: cur = t
+        else: out.append(cur); cur = word
+    return out + [cur]
 
-# ---- type and colour (two text sizes plus the step titles)
-BODY, TITLE = 25, 27            # 25 units = 7.1 pt at 170 mm
-LEAD = 30
-INK, SUB = '#1b1b1b', '#4a4a4a'
-RULE, FRAME, ARROW = '#c9c9c9', '#bdbdbd', '#555555'
-GOOD, BAD = '#4c7a5f', '#a3554c'          # desaturated, the only accent
-RED, BLUE = '#c4372f', '#2f56a6'          # legend dots = ball colours in the clips
-FONT = "Helvetica, Arial, sans-serif"
+# ---- type and colour: one family, two sizes
+FONT = "'Helvetica Neue', Helvetica, Arial, sans-serif"
+SM, LG = 24.7, 28.2             # 7 pt and 8 pt
+LEAD = 33
+INK, GREY = '#1c1c1e', '#686868'  # grey on white 5.6:1
+LINE, ARROW = '#d2d2d2', '#a0a0a0'
+GOOD, BAD = '#3d7a52', '#b04a3f'
+RED, BLUE = '#d8453b', '#2f6bd0'
 
 # ---- grid
 W = 1700
-G, g = 26, 6                    # column gutter, gap inside a filmstrip
-IW, IH = 135, 113               # every image: same size, aspect 660:555
-STRIP = 3 * IW + 2 * g
-cols = {}
-x = 0
-for k, w in [('row', 140), ('sim', IW), ('ren', STRIP), ('gen', 284), ('out', STRIP), ('chk', None)]:
-    w = w if w else W - x
-    cols[k] = (x, w); x += w + G
-
-T_Y = 26
-M_Y = 44
-M_L = M_Y + IH + 32
-SEP = M_L + 2 * LEAD + 22
-C_Y = SEP + 22
-C_L = C_Y + IH + 32
-LEG = C_L + LEAD + 22
-H = LEG + 12
+LBLX = 22                        # rotated row labels
+AX, AW = 44, 300; AH = AW * 4 / 5
+BGAP = 9; BFH = (AH - 2 * BGAP) / 3; BW = BFH * 16 / 10; BX = AX + AW + 44
+CX = BX + BW + 44; CW = 280
+DX = CX + CW + 44; DW = 460; DH = DW * 4 / 5
+EX = DX + DW + 34
+HEAD = 30                        # step titles baseline
+R1 = 62                          # row 1 image top (big image)
+R2 = R1 + DH + 64
+TOP = [R1, R2]
+AXIS = [R1 + AH / 2, R2 + AH / 2]     # arrows run at the centre of the small images; all images hang from the row top
+H = round(R2 + DH + 8)
 
 o = []; a = o.append
-
-def text(x, y, s, size=BODY, weight=400, fill=SUB, anchor='start', italic=False):
-    s = s.replace('&', '&amp;')
-    st = ' font-style="italic"' if italic else ''
-    a(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" font-weight="{weight}" fill="{fill}" text-anchor="{anchor}"{st}>{s}</text>')
-
-def para(x, y, s, w, fill=SUB, italic=False, weight=400):
-    ls = wrap(s, w, BODY)
-    for i, l in enumerate(ls):
-        text(x, y + i * LEAD, l, BODY, weight, fill, italic=italic)
-    return len(ls)
-
-def label(col, y, s, fill=SUB, italic=False):
-    x, w = cols[col]
-    return para(x, y, s, w + G - 12, fill, italic)
-
-def title(col, s, num=None):
-    x = cols[col][0]
-    if num:
-        text(x, T_Y, str(num), TITLE, 600, INK)
-        text(x + 24, T_Y, s, TITLE, 600, INK)
-    else:
-        text(x, T_Y, s, TITLE, 600, INK)
-
-def image(x, y, name):
-    a(f'<image x="{x}" y="{y}" width="{IW}" height="{IH}" href="{img(name)}" preserveAspectRatio="xMidYMid slice"/>')
-    a(f'<rect x="{x+0.4}" y="{y+0.4}" width="{IW-0.8}" height="{IH-0.8}" fill="none" stroke="{FRAME}" stroke-width="0.8"/>')
-
-def strip(col, y, names):
-    for i, n in enumerate(names):
-        image(cols[col][0] + i * (IW + g), y, n)
+def esc(s): return s.replace('&', '&amp;')
+def text(x, y, s, size=SM, fill=GREY, weight=400, anchor='start', extra=''):
+    a(f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size}" font-weight="{weight}" fill="{fill}" text-anchor="{anchor}"{extra}>{esc(s)}</text>')
 
 def arrow(x1, x2, y):
-    x1 += 4; x2 -= 4
-    a(f'<line x1="{x1}" y1="{y}" x2="{x2-1}" y2="{y}" stroke="{ARROW}" stroke-width="1.3"/>')
-    a(f'<polyline points="{x2-5},{y-4} {x2},{y} {x2-5},{y+4}" fill="none" stroke="{ARROW}" stroke-width="1.3" stroke-linejoin="miter"/>')
+    a(f'<path d="M{x1:.1f} {y:.1f}H{x2 - 1:.1f}" stroke="{ARROW}" stroke-width="1.3" fill="none"/>')
+    a(f'<path d="M{x2 - 8:.1f} {y - 5:.1f}L{x2:.1f} {y:.1f}L{x2 - 8:.1f} {y + 5:.1f}" stroke="{ARROW}" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>')
 
-def verdict(cy, good, big, small):
-    x = cols['chk'][0]
-    c = GOOD if good else BAD
-    ix, iy = x + 12, cy - 8
-    a(f'<circle cx="{ix}" cy="{iy}" r="12" fill="none" stroke="{c}" stroke-width="1.8"/>')
-    if good:
-        a(f'<polyline points="{ix-5.5},{iy+0.5} {ix-1.5},{iy+4.5} {ix+6},{iy-4.5}" fill="none" stroke="{c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
-    else:
-        a(f'<path d="M{ix-4.5},{iy-4.5} L{ix+4.5},{iy+4.5} M{ix+4.5},{iy-4.5} L{ix-4.5},{iy+4.5}" stroke="{c}" stroke-width="2" stroke-linecap="round"/>')
-    text(x + 34, cy + 1, big, TITLE, 600, INK)
-    text(x, cy + LEAD + 2, small, BODY, 400, SUB)
+def photo(x, y, w, h, name):
+    a(f'<image x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" href="{img(name)}" preserveAspectRatio="none"/>')
+    a(f'<rect x="{x + .5:.1f}" y="{y + .5:.1f}" width="{w - 1:.1f}" height="{h - 1:.1f}" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="1"/>')
 
-def box(y, lines_):
-    x, w = cols['gen']
-    a(f'<rect x="{x+0.5}" y="{y+0.5}" width="{w-1}" height="{IH-1}" fill="none" stroke="#5a5a5a" stroke-width="1"/>')
-    n = len(lines_)
-    y0 = y + IH / 2 - (n - 1) * LEAD / 2 + 9
-    for i, s in enumerate(lines_):
-        text(x + w / 2, y0 + i * LEAD, s, BODY, 400, INK, 'middle')
+def strobe(x, y, w, h, key):
+    m = M[key]; photo(x, y, w, h, f'strobe_{key}.jpg')
+    k = h / m['h']
+    last = -99
+    for by in m['blue']:
+        if by - last < 12: continue          # two flashes before release: one line, not a double line
+        last = by
+        a(f'<path d="M{x + 1:.1f} {y + by * k:.1f}H{x + w - 1:.1f}" stroke="#000" stroke-opacity=".24" stroke-width="1"/>')
 
-# ---------------- titles
-title('sim', 'Simulate', 1)
-title('ren', 'Render', 2)
-title('gen', 'Generate', 3)
-title('out', 'Generated clip')
-title('chk', 'Check', 4)
+def title(x, n, s):
+    text(x, HEAD, str(n), LG, GREY, 500)
+    text(x + 22, HEAD, s, LG, INK, 500)
 
-def rowlabel(y, ls):
-    for i, l in enumerate(ls):
-        text(0, y + 20 + i * LEAD, l, BODY, 600, INK)
+title(AX, 1, 'Simulate'); title(BX, 2, 'Render'); title(CX, 3, 'Generate'); title(DX, 4, 'Check')
 
-# ---------------- main row: simulation-guided
-rowlabel(M_Y, ['With', 'simulation'])
-image(cols['sim'][0], M_Y, 'strobe.jpg')
-label('sim', M_L, 'Exact motion')
-strip('ren', M_Y, ['ref_0.jpg', 'ref_2.5.jpg', 'ref_3.0.jpg'])
-label('ren', M_L, 'Plain reference clip')
-box(M_Y, ['Kling 4.0', 'Seedance 2.5 Flash', 'Gemini Omni 1.2 Flash'])
-label('gen', M_L, '\u201cUse the attached video as the exact motion reference.\u201d + scene text', italic=True)
-strip('out', M_Y, ['kwr_0.jpg', 'kwr_2.5.jpg', 'kwr_3.0.jpg'])
-label('out', M_L, 'Both balls land together')
-verdict(M_Y + IH / 2, True, '38 of 45', 'right and clean')
-ym = M_Y + IH / 2
-for l, r in [('sim', 'ren'), ('ren', 'gen'), ('gen', 'out'), ('out', 'chk')]:
-    arrow(cols[l][0] + cols[l][1], cols[r][0], ym)
+# row labels, rotated, centred on each row
+for yc, s in zip([R1 + DH / 2, R2 + DH / 2], ['Simulation-guided', 'Text only']):
+    text(LBLX, yc, s, LG, INK, 500, 'middle', f' transform="rotate(-90 {LBLX} {yc:.1f})"')
 
-# ---------------- control row: text only
-a(f'<line x1="0" y1="{SEP}" x2="{W}" y2="{SEP}" stroke="{RULE}" stroke-width="0.8"/>')
-rowlabel(C_Y, ['Text', 'only'])
-px = cols['sim'][0]; pw = cols['ren'][0] + cols['ren'][1] - px
+# ---- row 1
+y0 = R1
+strobe(AX, y0, AW, AH, 'sim')
+ky = y0 + AH + 30                  # inline key
+a(f'<circle cx="{AX + 6}" cy="{ky - 8}" r="6" fill="{RED}"/>'); text(AX + 18, ky, 'shot')
+a(f'<circle cx="{AX + 84}" cy="{ky - 8}" r="6" fill="{BLUE}"/>'); text(AX + 96, ky, 'dropped')
+for j in range(3):                 # the plain clip as a short film strip, top to bottom in time
+    photo(BX, y0 + j * (BFH + BGAP), BW, BFH, f'render_{j}.jpg')
+text(BX, ky, 'Plain clip')
+arrow(AX + AW + 10, BX - 10, AXIS[0])
+arrow(BX + BW + 10, CX - 10, AXIS[0])
+
+# ---- row 2
 q = '\u201c\u2026 The launcher fires the red ball out sideways over the edge. At the same moment the clamp lets go of the blue ball. \u2026\u201d'
-ql = wrap(q, pw, BODY)
-qy = C_Y + IH / 2 - (len(ql) - 1) * LEAD / 2 + 9
-for i, l in enumerate(ql):
-    text(px, qy + i * LEAD, l, BODY, 400, SUB, italic=True)
-label('ren', C_L, '') if False else None
-box(C_Y, ['Same models'])
-label('gen', C_L, 'Scene text only', italic=True)
-strip('out', C_Y, ['ktx_0.jpg', 'ktx_1.5.jpg', 'ktx_2.17.jpg'])
-label('out', C_L, 'The dropped ball lands first')
-verdict(C_Y + IH / 2, False, '2 of 45', 'right and clean')
-yc = C_Y + IH / 2
-for l, r in [('ren', 'gen'), ('gen', 'out'), ('out', 'chk')]:
-    arrow(cols[l][0] + cols[l][1], cols[r][0], yc)
+ql = ['\u201c\u2026 The launcher fires the red', 'ball out sideways over the edge.', 'At the same moment the clamp', 'lets go of the blue ball. \u2026\u201d']
+qy = R2 + 20 + LEAD + 6               # hangs from the row top, like everything else
+text(AX, qy - LEAD - 6, 'Prompt, outcome not stated', SM, INK, 500)
+for i, l in enumerate(ql): text(AX, qy + i * LEAD, l, SM, GREY)
+arrow(BX + BW + 10, CX - 10, AXIS[1])
 
-# ---------------- legend
-a(f'<line x1="0" y1="{LEG-36}" x2="{W}" y2="{LEG-36}" stroke="{RULE}" stroke-width="0.8"/>') if False else None
-lx = 0
-text(lx, LEG, 'Drop vs shoot. Known outcome: both balls land together.', BODY, 400, SUB)
-lx = width('Drop vs shoot. Known outcome: both balls land together.', BODY) + 40
-for c, s_ in [(RED, 'shot ball'), (BLUE, 'dropped ball')]:
-    a(f'<circle cx="{lx+7}" cy="{LEG-8}" r="7" fill="{c}"/>')
-    text(lx + 22, LEG, s_, BODY, 400, SUB)
-    lx += 22 + width(s_, BODY) + 32
+# ---- the shared video model
+ct, cb = R1, R2 + DH              # the shared stage spans the full height of both rows
+a(f'<rect x="{CX + .6:.1f}" y="{ct:.1f}" width="{CW - 1.2:.1f}" height="{cb - ct:.1f}" rx="8" fill="#f4f4f1"/>')
+names = ['Kling 4.0', 'Seedance 2.5 Flash', 'Gemini Omni 1.2 Flash']
+cy = (ct + cb) / 2 - (len(names)) * LEAD / 2 + 8
+text(CX + CW / 2, cy, 'Video model', LG, INK, 500, 'middle')
+for i, s in enumerate(names): text(CX + CW / 2, cy + (i + 1) * LEAD + 4, s, SM, GREY, 400, 'middle')
+for yc in AXIS: arrow(CX + CW + 10, DX - 10, yc)
+
+# ---- results and verdicts
+strobe(DX, R1, DW, DH, 'ref'); strobe(DX, R2, DW, DH, 'txt')
+def mark(x, y, ok):                # thin drawn tick or cross, cap height of 8 pt text
+    if ok:
+        a(f'<path d="M{x:.1f} {y - 9:.1f}L{x + 6.5:.1f} {y - 2:.1f}L{x + 18:.1f} {y - 19:.1f}" stroke="{GOOD}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>')
+    else:
+        a(f'<path d="M{x + 2:.1f} {y - 18:.1f}L{x + 16:.1f} {y - 2:.1f}M{x + 16:.1f} {y - 18:.1f}L{x + 2:.1f} {y - 2:.1f}" stroke="{BAD}" stroke-width="3" fill="none" stroke-linecap="round"/>')
+def verdict(top, ok, head, sub, n):
+    y = top + 21                     # cap height of 8 pt text sits on the image top
+    mark(EX, y, ok)
+    text(EX + 30, y, head, LG, INK, 500)
+    text(EX + 30, y + LEAD, sub, SM, GREY)
+    text(EX + 30, y + 2 * LEAD + 34, n, LG, INK, 500)
+    text(EX + 30, y + 3 * LEAD + 34, 'right and clean', SM, GREY)
+verdict(R1, True, 'Level at every flash', 'Both balls land together', '38 of 45 clips')
+verdict(R2, False, 'Not level', 'Dropped ball lands first', '2 of 45 clips')
 
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">\n'
        f'<rect width="{W}" height="{H}" fill="#fff"/>\n' + '\n'.join(o) + '\n</svg>\n')
 open(OUT, 'w').write(svg)
-print('ok H =', H)
+print('ok H =', H, 'E width =', W - EX)
