@@ -1,0 +1,10 @@
+{
+  "responsesCsv": "",
+  "questions": [
+    {"id": "cart-mass", "title": "A ball hangs in an accelerating, then braking, cart", "csvColumn": "Question 1: cart", "options": ["Option A (placeholder)", "Option B (placeholder)", "Option C (placeholder)"], "correct": null, "system": "cart-mass", "image": "references/cart-mass.jpg", "text": "A ball hangs from the ceiling of a cart. The cart speeds up, then brakes. What does the ball do?"},
+    {"id": "slinky-drop", "title": "Slinky drop: a spring hung on a string, string cut", "csvColumn": "Question 2: slinky", "options": ["Option A (placeholder)", "Option B (placeholder)", "Option C (placeholder)"], "correct": null, "system": "slinky-drop", "image": "references/slinky-drop.jpg", "text": "A slinky hangs from a string. The string is cut. What does the bottom of the slinky do while the top falls?"},
+    {"id": "newtons-cradle", "title": "Newton's cradle with two balls lifted", "csvColumn": "Question 3: cradle", "options": ["Option A (placeholder)", "Option B (placeholder)", "Option C (placeholder)"], "correct": null, "system": "newtons-cradle_two", "image": "references/newtons-cradle_two.jpg", "text": "Two balls of a Newton's cradle are lifted and released together. What happens at the other end?"},
+    {"id": "drop-vs-shoot", "title": "Drop vs shoot: ball shot sideways vs ball dropped", "csvColumn": "Question 4: drop vs shoot", "options": ["Option A (placeholder)", "Option B (placeholder)", "Option C (placeholder)"], "correct": null, "system": "drop-vs-shoot", "image": "references/drop-vs-shoot.jpg", "text": "One ball is shot sideways and another is dropped at the same moment from the same height. Which hits the ground first?"},
+    {"id": "loop", "title": "Loop: minimum start height to complete the loop", "csvColumn": "Question 5: loop", "options": ["Very high", "Half the track height", "The track height"], "correct": null, "system": "loop-the-loop_low", "image": "references/loop-the-loop_low.jpg", "text": "A ball rolls down a track into a loop. How high must it start to complete the loop?"}
+  ]
+}
