@@ -10,9 +10,10 @@ S = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(S))
 FPS = 24
 CLIPS = {
-    # name: (clip, flash times in s, crop x0, y0, w, h)   all crops are 5:4
+    # name: (clip, flash times in s, crop x0, y0, w, h)   all crops are 5:4 except simw (16:10)
     'sim': ('references/drop-vs-shoot.mp4',               [1.5, 1.75, 2.0, 2.25, 2.5, 2.75, 3.0],  455, 225, 600, 480),
     'ref': ('clips/drop-vs-shoot/reference_kling_r3.mp4', [1.5, 1.75, 2.0, 2.25, 2.5, 2.75, 3.0],  455, 225, 600, 480),
+    'simw': ('references/drop-vs-shoot.mp4',              [1.5, 1.75, 2.0, 2.25, 2.5, 2.75, 3.0],  371, 225, 768, 480),   # 16:10, for the laptop screen
     'txt': ('clips/drop-vs-shoot/text_kling_r3.mp4',      [1.0, 1.25, 1.5, 1.75, 2.0, 2.25],       320, 122, 700, 560),
 }
 RENDER = [1.5, 2.0, 2.25]          # plain reference clip, the stack in step 2 (front = last)
