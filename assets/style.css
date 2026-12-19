@@ -293,3 +293,12 @@ figure { margin: 0; }
 .affil { margin: .5rem 0 0; font-family: var(--sans, system-ui, sans-serif); font-size: .875rem; line-height: 1.5; color: var(--ink-2); }
 .affil a { color: inherit; }
 .authors sup, .affil sup { font-size: .7em; }
+
+/* ---------- human predictions (Figure 6, block written by figures/fig6-src/build.py) ---------- */
+.qlinks { font-family: var(--sans); font-size: .9375rem; line-height: 1.55; color: var(--ink-3); margin-block: 0 1.5rem; }
+.qlinks a { padding-block: .65rem; }   /* inline padding: a taller hit area, same line height */
+.fig6 .plate { background: #fff; overflow-x: auto; }
+.fig6 img { display: block; width: 100%; height: auto; }
+.fig6 figcaption { margin-top: .9rem; max-width: 50rem; }
+@media (prefers-color-scheme: dark) { .fig6 .plate { padding: .75rem; border-radius: 2px; } }
+@media (max-width: 44rem) { .fig6 img { width: 42rem; max-width: none; } }
