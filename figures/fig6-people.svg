@@ -2,7 +2,7 @@
 <rect width="1700" height="718" fill="#fff"/>
 <text x="262" y="29" font-size="28.2" fill="#1c1c1e" font-weight="500"><tspan font-weight="700">a</tspan><tspan dx="9">What people predicted</tspan></text>
 <text x="1068" y="29" font-size="28.2" fill="#1c1c1e" font-weight="500"><tspan font-weight="700">b</tspan><tspan dx="9">Right outcome</tspan></text>
-<text x="262.0" y="62.0" font-size="24.7" font-weight="400" fill="#686868" text-anchor="start">Share choosing each answer. n = 154, 19 to 21 Dec 2026</text>
+<text x="262.0" y="62.0" font-size="24.7" font-weight="400" fill="#686868" text-anchor="start">Share choosing each answer. n = 132, 19 to 22 Dec 2026</text>
 <circle cx="1075" cy="53.5" r="6.5" fill="#2e2e30"/>
 <text x="1087.0" y="62.0" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">People</text>
 <circle cx="1195.197833" cy="53.5" r="6.5" fill="#b04a3f"/>
@@ -21,16 +21,17 @@
 <text x="1584.0" y="704.0" font-size="24.7" font-weight="400" fill="#686868" text-anchor="middle">100%</text>
 <text x="0.0" y="142.0" font-size="28.2" font-weight="500" fill="#1c1c1e" text-anchor="start">Ball in a cart</text>
 <text x="0.0" y="175.0" font-size="24.7" font-weight="400" fill="#686868" text-anchor="start">control</text>
-<rect x="262.0" y="112" width="616.8" height="40" fill="#2e2e30"/>
-<text x="271.0" y="140.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">85%</text>
-<rect x="881.3" y="112" width="68.4" height="40" fill="#d9d9d9"/>
-<rect x="952.2" y="112" width="35.3" height="40" fill="#d9d9d9"/>
+<rect x="262.0" y="112" width="604.2" height="40" fill="#2e2e30"/>
+<text x="271.0" y="140.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">83%</text>
+<rect x="868.7" y="112" width="74.7" height="40" fill="#d9d9d9"/>
+<text x="877.7" y="140.6" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">11%</text>
+<rect x="945.9" y="112" width="41.6" height="40" fill="#d9d9d9"/>
 <path d="M262.0 170.0L268.5 177.0L280.0 160.0" stroke="#3d7a52" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="288.0" y="179.0" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">swings back</text>
-<text x="848.6" y="179.0" font-size="24.7" font-weight="400" fill="#686868" text-anchor="start">straight 10%</text>
-<line x1="1068" y1="120" x2="1506.9" y2="120" stroke="#2e2e30" stroke-width="4"/>
-<circle cx="1506.9" cy="120" r="7" fill="#2e2e30"/>
-<text x="1520.9" y="128.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">85%</text>
+<text x="868.7" y="179.0" font-size="24.7" font-weight="400" fill="#686868" text-anchor="start">straight</text>
+<line x1="1068" y1="120" x2="1498.0" y2="120" stroke="#2e2e30" stroke-width="4"/>
+<circle cx="1498.0" cy="120" r="7" fill="#2e2e30"/>
+<text x="1512.0" y="128.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">83%</text>
 <line x1="1068" y1="147" x2="1584.0" y2="147" stroke="#b04a3f" stroke-width="4"/>
 <circle cx="1584.0" cy="147" r="7" fill="#b04a3f"/>
 <text x="1598.0" y="155.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">9 of 9</text>
@@ -40,17 +41,17 @@
 <line x1="0" y1="208" x2="990" y2="208" stroke="#d2d2d2" stroke-width="1"/>
 <text x="0.0" y="258.0" font-size="28.2" font-weight="500" fill="#1c1c1e" text-anchor="start">Newton’s cradle</text>
 <text x="0.0" y="291.0" font-size="24.7" font-weight="400" fill="#686868" text-anchor="start">two balls</text>
-<rect x="262.0" y="228" width="560.0" height="40" fill="#2e2e30"/>
-<text x="271.0" y="256.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">77%</text>
-<rect x="824.5" y="228" width="158.2" height="40" fill="#b04a3f"/>
-<text x="833.5" y="256.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">22%</text>
-<rect x="985.3" y="228" width="2.2" height="40" fill="#d9d9d9"/>
+<rect x="262.0" y="228" width="538.0" height="40" fill="#2e2e30"/>
+<text x="271.0" y="256.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">74%</text>
+<rect x="802.5" y="228" width="179.5" height="40" fill="#b04a3f"/>
+<text x="811.5" y="256.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">25%</text>
+<rect x="984.5" y="228" width="3.0" height="40" fill="#d9d9d9"/>
 <path d="M262.0 286.0L268.5 293.0L280.0 276.0" stroke="#3d7a52" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="288.0" y="295.0" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">two rise</text>
-<text x="824.5" y="295.0" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">one ball out</text>
-<line x1="1068" y1="236" x2="1466.7" y2="236" stroke="#2e2e30" stroke-width="4"/>
-<circle cx="1466.7" cy="236" r="7" fill="#2e2e30"/>
-<text x="1480.7" y="244.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">77%</text>
+<text x="802.5" y="295.0" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">one ball out</text>
+<line x1="1068" y1="236" x2="1451.1" y2="236" stroke="#2e2e30" stroke-width="4"/>
+<circle cx="1451.1" cy="236" r="7" fill="#2e2e30"/>
+<text x="1465.1" y="244.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">74%</text>
 <line x1="1068" y1="263" x2="1125.3" y2="263" stroke="#b04a3f" stroke-width="4"/>
 <circle cx="1125.3" cy="263" r="7" fill="#b04a3f"/>
 <text x="1139.3" y="271.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">1 of 9</text>
@@ -59,17 +60,17 @@
 <text x="1598.0" y="298.6" font-size="24.7" font-weight="400" fill="#2b64a8" text-anchor="start">9 of 9</text>
 <line x1="0" y1="324" x2="990" y2="324" stroke="#d2d2d2" stroke-width="1"/>
 <text x="0.0" y="374.0" font-size="28.2" font-weight="500" fill="#1c1c1e" text-anchor="start">Drop vs shoot</text>
-<rect x="262.0" y="344" width="456.0" height="40" fill="#2e2e30"/>
+<rect x="262.0" y="344" width="455.3" height="40" fill="#2e2e30"/>
 <text x="271.0" y="372.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">63%</text>
-<rect x="720.5" y="344" width="238.6" height="40" fill="#b04a3f"/>
-<text x="729.5" y="372.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">33%</text>
-<rect x="961.6" y="344" width="25.9" height="40" fill="#d9d9d9"/>
+<rect x="719.8" y="344" width="240.2" height="40" fill="#b04a3f"/>
+<text x="728.8" y="372.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">33%</text>
+<rect x="962.4" y="344" width="25.1" height="40" fill="#d9d9d9"/>
 <path d="M262.0 402.0L268.5 409.0L280.0 392.0" stroke="#3d7a52" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="288.0" y="411.0" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">together</text>
-<text x="720.5" y="411.0" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">dropped ball first</text>
-<line x1="1068" y1="352" x2="1393.0" y2="352" stroke="#2e2e30" stroke-width="4"/>
-<circle cx="1393.0" cy="352" r="7" fill="#2e2e30"/>
-<text x="1407.0" y="360.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">63%</text>
+<text x="719.8" y="411.0" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">dropped ball first</text>
+<line x1="1068" y1="352" x2="1392.5" y2="352" stroke="#2e2e30" stroke-width="4"/>
+<circle cx="1392.5" cy="352" r="7" fill="#2e2e30"/>
+<text x="1406.5" y="360.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">63%</text>
 <line x1="1068" y1="379" x2="1182.7" y2="379" stroke="#b04a3f" stroke-width="4"/>
 <circle cx="1182.7" cy="379" r="7" fill="#b04a3f"/>
 <text x="1196.7" y="387.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">2 of 9</text>
@@ -78,20 +79,20 @@
 <text x="1598.0" y="414.6" font-size="24.7" font-weight="400" fill="#2b64a8" text-anchor="start">9 of 9</text>
 <line x1="0" y1="440" x2="990" y2="440" stroke="#d2d2d2" stroke-width="1"/>
 <text x="0.0" y="490.0" font-size="28.2" font-weight="500" fill="#1c1c1e" text-anchor="start">Slinky drop</text>
-<rect x="262.0" y="460" width="333.1" height="40" fill="#2e2e30"/>
+<rect x="262.0" y="460" width="333.9" height="40" fill="#2e2e30"/>
 <text x="271.0" y="488.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">46%</text>
-<rect x="597.6" y="460" width="215.0" height="40" fill="#b04a3f"/>
-<text x="606.6" y="488.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">30%</text>
-<rect x="815.1" y="460" width="139.3" height="40" fill="#d9d9d9"/>
-<text x="824.1" y="488.6" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">19%</text>
+<rect x="598.4" y="460" width="218.1" height="40" fill="#b04a3f"/>
+<text x="607.4" y="488.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">30%</text>
+<rect x="819.0" y="460" width="135.4" height="40" fill="#d9d9d9"/>
+<text x="828.0" y="488.6" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">19%</text>
 <rect x="956.9" y="460" width="30.6" height="40" fill="#d9d9d9"/>
 <path d="M262.0 518.0L268.5 525.0L280.0 508.0" stroke="#3d7a52" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="288.0" y="527.0" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">bottom stays</text>
-<text x="597.6" y="527.0" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">falls together</text>
+<text x="598.4" y="527.0" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">falls together</text>
 <text x="811.9" y="527.0" font-size="24.7" font-weight="400" fill="#686868" text-anchor="start">bottom falls first</text>
-<line x1="1068" y1="468" x2="1305.9" y2="468" stroke="#2e2e30" stroke-width="4"/>
-<circle cx="1305.9" cy="468" r="7" fill="#2e2e30"/>
-<text x="1319.9" y="476.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">46%</text>
+<line x1="1068" y1="468" x2="1306.5" y2="468" stroke="#2e2e30" stroke-width="4"/>
+<circle cx="1306.5" cy="468" r="7" fill="#2e2e30"/>
+<text x="1320.5" y="476.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">46%</text>
 <line x1="1068" y1="495" x2="1125.3" y2="495" stroke="#b04a3f" stroke-width="4"/>
 <circle cx="1125.3" cy="495" r="7" fill="#b04a3f"/>
 <text x="1139.3" y="503.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">1 of 9</text>
@@ -100,19 +101,19 @@
 <text x="1598.0" y="530.6" font-size="24.7" font-weight="400" fill="#2b64a8" text-anchor="start">9 of 9</text>
 <line x1="0" y1="556" x2="990" y2="556" stroke="#d2d2d2" stroke-width="1"/>
 <text x="0.0" y="606.0" font-size="28.2" font-weight="500" fill="#1c1c1e" text-anchor="start">Loop from too low</text>
-<rect x="262.0" y="576" width="319.0" height="40" fill="#2e2e30"/>
-<text x="271.0" y="604.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">44%</text>
-<rect x="583.5" y="576" width="295.3" height="40" fill="#b04a3f"/>
-<text x="592.5" y="604.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">41%</text>
-<rect x="881.3" y="576" width="106.2" height="40" fill="#d9d9d9"/>
-<text x="890.3" y="604.6" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">15%</text>
+<rect x="262.0" y="576" width="311.9" height="40" fill="#2e2e30"/>
+<text x="271.0" y="604.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">43%</text>
+<rect x="576.4" y="576" width="300.8" height="40" fill="#b04a3f"/>
+<text x="585.4" y="604.6" font-size="24.7" font-weight="500" fill="#fff" text-anchor="start">42%</text>
+<rect x="879.7" y="576" width="107.8" height="40" fill="#d9d9d9"/>
+<text x="888.7" y="604.6" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">15%</text>
 <path d="M262.0 634.0L268.5 641.0L280.0 624.0" stroke="#3d7a52" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="288.0" y="643.0" font-size="24.7" font-weight="400" fill="#1c1c1e" text-anchor="start">3 radii up</text>
-<text x="583.5" y="643.0" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">level with the top</text>
+<text x="576.4" y="643.0" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">level with the top</text>
 <text x="807.6" y="643.0" font-size="24.7" font-weight="400" fill="#686868" text-anchor="start">level with centre</text>
-<line x1="1068" y1="584" x2="1295.8" y2="584" stroke="#2e2e30" stroke-width="4"/>
-<circle cx="1295.8" cy="584" r="7" fill="#2e2e30"/>
-<text x="1309.8" y="592.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">44%</text>
+<line x1="1068" y1="584" x2="1290.8" y2="584" stroke="#2e2e30" stroke-width="4"/>
+<circle cx="1290.8" cy="584" r="7" fill="#2e2e30"/>
+<text x="1304.8" y="592.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">43%</text>
 <circle cx="1068.0" cy="611" r="7" fill="#b04a3f"/>
 <text x="1082.0" y="619.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">0 of 9</text>
 <line x1="1068" y1="638" x2="1354.7" y2="638" stroke="#2b64a8" stroke-width="4"/>
