@@ -29,8 +29,8 @@ def fetch():
     json.dump(d, open(f'{S}/data.json', 'w'), indent=1, sort_keys=True)
     return d
 
-# data.json leaves out respondents who reported being in high school; the public RPC cannot do that, so never fetch over it
-if '--offline' not in sys.argv: sys.exit('Use --offline: data.json is filtered (no high-school respondents), pq_public is not.')
+# data.json is the frozen data set of the paper (24 December 2026), so never fetch over it
+if '--offline' not in sys.argv: sys.exit('Use --offline: data.json is the frozen data set of the paper.')
 D = json.load(open(f'{S}/data.json'))
 A = D['answers']
 upd = datetime.fromisoformat(D['updated'])
@@ -78,7 +78,7 @@ def head(x, y, letter, title):
 
 head(A0, 29, 'a', 'What people predicted')
 head(B0, 29, 'b', 'Right outcome')
-status = f'interim, {DATE}' if not FINAL else f'19 to 22 Dec 2026'
+status = f'interim, {DATE}' if not FINAL else f'19 to 24 Dec 2026'
 s.text(A0, 29 + LEAD, f'Share choosing each answer. n = {N}, {status}', SM, GREY)
 
 # legend for b: marker + label, in the series colour
@@ -146,7 +146,7 @@ print('H =', H)
 
 # ---------------------------------------------------------------- caption
 r = {x['name']: x for x in rows}
-when = ('The questionnaire ran from 19 to 22 December 2026.' if FINAL else
+when = ('The answers were collected from 19 to 24 December 2026.' if FINAL else
         f'It opened on 19 December 2026 and stays open until the evening of 21 December 2026. These are interim results up to {DATE_LONG}.')
 cap = (f'Figure 6. What people predicted. {N} people completed an online questionnaire on the same five demonstrations. '
        f'Each question showed the setup as a line drawing and asked what happens next. '
@@ -164,7 +164,7 @@ open(f'{OUT}/fig6-caption.txt', 'w').write(cap + '\n')
 v = upd.strftime('%Y%m%d%H%M')
 esc = lambda t: t.replace('&', '&amp;').replace('<', '&lt;')
 title, body = cap.split('. ', 2)[0] + '. ' + cap.split('. ', 2)[1] + '.', cap.split('. ', 2)[2]
-state = ('final, 19 to 22 December 2026' if FINAL else 'interim until 21 December 2026')
+state = ('final, 19 to 24 December 2026' if FINAL else 'interim until 21 December 2026')
 block = f'''<!-- fig6:start (written by figures/fig6-src/build.py) -->
 <section class="humans" id="human-predictions" aria-labelledby="humans-h">
 <h2 id="humans-h">Human predictions</h2>
