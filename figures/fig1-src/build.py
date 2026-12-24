@@ -151,8 +151,8 @@ def verdict(top, ok, head_, sub, n):
     text(EX + 30, y + LEAD, sub, SM, GREY)
     text(EX + 30, y + 2 * LEAD + 34, n, LG, INK, 500)
     text(EX + 30, y + 3 * LEAD + 34, 'right and clean', SM, GREY)
-verdict(R1, True, 'Level at every flash', 'Both balls land together', '38 of 45 clips')
-verdict(R2, False, 'Not level', 'Dropped ball lands first', '2 of 45 clips')
+verdict(R1, True, 'Level at every flash', 'Both balls land together', '39 of 45 clips')
+verdict(R2, False, 'Not level', 'Dropped ball lands first', '7 of 45 clips')
 
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">\n'
        f'<rect width="{W}" height="{H}" fill="#fff"/>\n' + '\n'.join(o) + '\n</svg>\n')

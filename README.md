@@ -1,15 +1,15 @@
 # Simulation-guided video generation: supplementary results
 
-Supplementary material for the manuscript "A Simulation Is Worth a Thousand Prompts: Guiding AI Video Generators From 4% to 84% Correct Classroom Physics" (under review).
+Supplementary material for the manuscript "A Simulation Is Worth a Thousand Prompts: A Technological Solution for Using AI-Generated Video in Physics Teaching" (under review).
 
 Ofek Levy and Yossi Ben-Zion, Department of Physics, Bar-Ilan University, Ramat Gan, Israel. Corresponding author: benzioy@biu.ac.il
 
-The study asks whether current video generators film the true outcome of five classroom mechanics demonstrations (four with a counter-intuitive outcome, one control). Three models made each scene three times from a text prompt alone and three times with a plain simulation clip attached as a motion reference: 90 generated clips. Each clip was judged by eye as right, right with a flaw, or wrong.
+The study asks whether current video generators film the true outcome of five classroom mechanics demonstrations (four with a counter-intuitive outcome, one control). Three models made each scene three times from a text prompt alone and three times with a plain simulation clip attached as a motion reference: 90 generated clips. The two authors judged each clip as right, right with a flaw, or wrong, each working alone, in random order and without being told how the clip was made. The verdicts in this repository are the joint ones, agreed after the independent round.
 
 | | Right | Right with a flaw | Wrong |
 |---|---|---|---|
-| Text only (45 clips) | 2 | 11 | 32 |
-| With simulation reference (45 clips) | 38 | 3 | 4 |
+| Text only (45 clips) | 7 | 7 | 31 |
+| With simulation reference (45 clips) | 39 | 1 | 5 |
 
 ## Contents
 

@@ -32,9 +32,9 @@
 <line x1="1068" y1="120" x2="1492.4" y2="120" stroke="#2e2e30" stroke-width="4"/>
 <circle cx="1492.4" cy="120" r="7" fill="#2e2e30"/>
 <text x="1506.4" y="128.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">82%</text>
-<line x1="1068" y1="147" x2="1584.0" y2="147" stroke="#b04a3f" stroke-width="4"/>
-<circle cx="1584.0" cy="147" r="7" fill="#b04a3f"/>
-<text x="1598.0" y="155.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">9 of 9</text>
+<line x1="1068" y1="147" x2="1469.3" y2="147" stroke="#b04a3f" stroke-width="4"/>
+<circle cx="1469.3" cy="147" r="7" fill="#b04a3f"/>
+<text x="1483.3" y="155.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">7 of 9</text>
 <line x1="1068" y1="174" x2="1584.0" y2="174" stroke="#2b64a8" stroke-width="4"/>
 <circle cx="1584.0" cy="174" r="7" fill="#2b64a8"/>
 <text x="1598.0" y="182.6" font-size="24.7" font-weight="400" fill="#2b64a8" text-anchor="start">9 of 9</text>
@@ -55,9 +55,9 @@
 <line x1="1068" y1="263" x2="1125.3" y2="263" stroke="#b04a3f" stroke-width="4"/>
 <circle cx="1125.3" cy="263" r="7" fill="#b04a3f"/>
 <text x="1139.3" y="271.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">1 of 9</text>
-<line x1="1068" y1="290" x2="1584.0" y2="290" stroke="#2b64a8" stroke-width="4"/>
-<circle cx="1584.0" cy="290" r="7" fill="#2b64a8"/>
-<text x="1598.0" y="298.6" font-size="24.7" font-weight="400" fill="#2b64a8" text-anchor="start">9 of 9</text>
+<line x1="1068" y1="290" x2="1526.7" y2="290" stroke="#2b64a8" stroke-width="4"/>
+<circle cx="1526.7" cy="290" r="7" fill="#2b64a8"/>
+<text x="1540.7" y="298.6" font-size="24.7" font-weight="400" fill="#2b64a8" text-anchor="start">8 of 9</text>
 <line x1="0" y1="324" x2="990" y2="324" stroke="#d2d2d2" stroke-width="1"/>
 <text x="0.0" y="374.0" font-size="28.2" font-weight="500" fill="#1c1c1e" text-anchor="start">Drop vs shoot</text>
 <rect x="262.0" y="344" width="354.7" height="40" fill="#2e2e30"/>
@@ -94,9 +94,9 @@
 <line x1="1068" y1="468" x2="1277.8" y2="468" stroke="#2e2e30" stroke-width="4"/>
 <circle cx="1277.8" cy="468" r="7" fill="#2e2e30"/>
 <text x="1291.8" y="476.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">41%</text>
-<line x1="1068" y1="495" x2="1125.3" y2="495" stroke="#b04a3f" stroke-width="4"/>
-<circle cx="1125.3" cy="495" r="7" fill="#b04a3f"/>
-<text x="1139.3" y="503.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">1 of 9</text>
+<line x1="1068" y1="495" x2="1240.0" y2="495" stroke="#b04a3f" stroke-width="4"/>
+<circle cx="1240.0" cy="495" r="7" fill="#b04a3f"/>
+<text x="1254.0" y="503.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">3 of 9</text>
 <line x1="1068" y1="522" x2="1584.0" y2="522" stroke="#2b64a8" stroke-width="4"/>
 <circle cx="1584.0" cy="522" r="7" fill="#2b64a8"/>
 <text x="1598.0" y="530.6" font-size="24.7" font-weight="400" fill="#2b64a8" text-anchor="start">9 of 9</text>
@@ -115,8 +115,9 @@
 <line x1="1068" y1="584" x2="1275.4" y2="584" stroke="#2e2e30" stroke-width="4"/>
 <circle cx="1275.4" cy="584" r="7" fill="#2e2e30"/>
 <text x="1289.4" y="592.6" font-size="24.7" font-weight="400" fill="#2e2e30" text-anchor="start">40%</text>
-<circle cx="1068.0" cy="611" r="7" fill="#b04a3f"/>
-<text x="1082.0" y="619.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">0 of 9</text>
+<line x1="1068" y1="611" x2="1125.3" y2="611" stroke="#b04a3f" stroke-width="4"/>
+<circle cx="1125.3" cy="611" r="7" fill="#b04a3f"/>
+<text x="1139.3" y="619.6" font-size="24.7" font-weight="400" fill="#b04a3f" text-anchor="start">1 of 9</text>
 <line x1="1068" y1="638" x2="1354.7" y2="638" stroke="#2b64a8" stroke-width="4"/>
 <circle cx="1354.7" cy="638" r="7" fill="#2b64a8"/>
 <text x="1368.7" y="646.6" font-size="24.7" font-weight="400" fill="#2b64a8" text-anchor="start">5 of 9</text>

@@ -153,7 +153,7 @@ cap = (f'Figure 6. What people predicted. {N} people completed an online questio
        f'Every answer was chosen before any outcome was shown, and no feedback was given. {when} '
        f'(a) The share of people choosing each answer. Dark is the right answer (\u2713). '
        f'Red is the wrong answer that matches what the video models filmed from text alone. Grey are the other wrong answers. '
-       f'The cart has no red answer, because its text-only clips were right. '
+       f'The cart has no red answer, because most of its text-only clips were right. '
        f'(b) The right outcome on one scale. People are the share who chose the right answer. '
        f'Video is the number of the 9 clips of each system that show the right outcome, made from text alone or with the simulation as reference. '
        f'A clip with a flaw but the right outcome counts as right.')

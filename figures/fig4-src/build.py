@@ -7,7 +7,7 @@ PW = (W - AX - G0 - 2 * G) / 4; PH = PW * 3 / 4
 COLS = [('sim', None, 'Simulation', 'The true motion. The ball swings back, then forward.'),
         ('kling', 'ok', 'Kling 4.0', 'Round 2. Right swing, clean.'),
         ('seedance', 'flaw', 'Seedance 2.5 Flash', 'Round 3. Right swing, but two balls hang on one string.'),
-        ('omni', 'flaw', 'Gemini Omni 1.2 Flash', 'Round 2. Right swing, but the rod stays fixed in the room.')]
+        ('omni', 'ok', 'Gemini Omni 1.2 Flash', 'Round 2. Right swing, though the rod stays fixed in the room.')]
 ROWS = ['At rest', 'Speeding up', 'Braking']
 LAB = 21 + 2 * LEAD + 18
 s = SVG()

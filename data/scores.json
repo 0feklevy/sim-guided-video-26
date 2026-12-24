@@ -31,7 +31,7 @@
   "condition": "text",
   "model": "Seedance 2.5 Flash",
   "round": 1,
-  "verdict": "wrong",
+  "verdict": "flawed",
   "note": "spring threaded on a vertical rod",
   "file": "clips/slinky-drop/text_seedance_r1.mp4"
  },
@@ -49,7 +49,7 @@
   "condition": "text",
   "model": "Seedance 2.5 Flash",
   "round": 3,
-  "verdict": "wrong",
+  "verdict": "flawed",
   "note": "same as round 2",
   "file": "clips/slinky-drop/text_seedance_r3.mp4"
  },
@@ -175,7 +175,7 @@
   "condition": "text",
   "model": "Kling 4.0",
   "round": 2,
-  "verdict": "wrong",
+  "verdict": "flawed",
   "note": "seven balls, none lifted. a stick pokes the row. one ball swings on each side",
   "file": "clips/newtons-cradle_two/text_kling_r2.mp4"
  },
@@ -193,7 +193,7 @@
   "condition": "text",
   "model": "Seedance 2.5 Flash",
   "round": 1,
-  "verdict": "flawed",
+  "verdict": "wrong",
   "note": "seven balls. two do go out, but they hover outside the frame and never swing back",
   "file": "clips/newtons-cradle_two/text_seedance_r1.mp4"
  },
@@ -301,7 +301,7 @@
   "condition": "reference",
   "model": "Gemini Omni 1.2 Flash",
   "round": 1,
-  "verdict": "flawed",
+  "verdict": "wrong",
   "note": "six balls at the start, one vanishes. about 1.5 s frozen",
   "file": "clips/newtons-cradle_two/reference_omni_r1.mp4"
  },
@@ -310,7 +310,7 @@
   "condition": "reference",
   "model": "Gemini Omni 1.2 Flash",
   "round": 2,
-  "verdict": "flawed",
+  "verdict": "right",
   "note": "one swing replaced by about 1 s of all five at rest",
   "file": "clips/newtons-cradle_two/reference_omni_r2.mp4"
  },
@@ -328,7 +328,7 @@
   "condition": "text",
   "model": "Kling 4.0",
   "round": 1,
-  "verdict": "flawed",
+  "verdict": "wrong",
   "note": "land within about 0.15 s. but the shot ball drops almost straight down and rolls away only after landing",
   "file": "clips/drop-vs-shoot/text_kling_r1.mp4"
  },
@@ -364,8 +364,8 @@
   "condition": "text",
   "model": "Seedance 2.5 Flash",
   "round": 2,
-  "verdict": "wrong",
-  "note": "shot ball drifts level for about 2 s. camera pans. it lands well after",
+  "verdict": "right",
+  "note": "the two balls stay level and land within about 0.1 s. the fall starts slowly and the camera pans",
   "file": "clips/drop-vs-shoot/text_seedance_r2.mp4"
  },
  {
@@ -535,7 +535,7 @@
   "condition": "text",
   "model": "Seedance 2.5 Flash",
   "round": 3,
-  "verdict": "wrong",
+  "verdict": "flawed",
   "note": "rolls past the loop without entering it",
   "file": "clips/loop-the-loop_low/text_seedance_r3.mp4"
  },
@@ -652,7 +652,7 @@
   "condition": "text",
   "model": "Kling 4.0",
   "round": 1,
-  "verdict": "flawed",
+  "verdict": "right",
   "note": "rod sticks out through the roof. oversized ball",
   "file": "clips/cart-mass/text_kling_r1.mp4"
  },
@@ -670,8 +670,8 @@
   "condition": "text",
   "model": "Kling 4.0",
   "round": 3,
-  "verdict": "flawed",
-  "note": "rod pierces the roof",
+  "verdict": "wrong",
+  "note": "swing does not match the motion of the box. rod pierces the roof",
   "file": "clips/cart-mass/text_kling_r3.mp4"
  },
  {
@@ -679,8 +679,8 @@
   "condition": "text",
   "model": "Seedance 2.5 Flash",
   "round": 1,
-  "verdict": "right",
-  "note": "box partly leaves the frame",
+  "verdict": "wrong",
+  "note": "swing does not match the motion of the box. box partly leaves the frame",
   "file": "clips/cart-mass/text_seedance_r1.mp4"
  },
  {
@@ -688,7 +688,7 @@
   "condition": "text",
   "model": "Seedance 2.5 Flash",
   "round": 2,
-  "verdict": "flawed",
+  "verdict": "right",
   "note": "no visible string. rod through the lid",
   "file": "clips/cart-mass/text_seedance_r2.mp4"
  },
@@ -706,7 +706,7 @@
   "condition": "text",
   "model": "Gemini Omni 1.2 Flash",
   "round": 1,
-  "verdict": "flawed",
+  "verdict": "right",
   "note": "rod stays standing on the table while the box rolls away",
   "file": "clips/cart-mass/text_omni_r1.mp4"
  },
@@ -715,7 +715,7 @@
   "condition": "text",
   "model": "Gemini Omni 1.2 Flash",
   "round": 2,
-  "verdict": "flawed",
+  "verdict": "right",
   "note": "rod fixed in the world. box rolls back by itself",
   "file": "clips/cart-mass/text_omni_r2.mp4"
  },
@@ -724,7 +724,7 @@
   "condition": "text",
   "model": "Gemini Omni 1.2 Flash",
   "round": 3,
-  "verdict": "flawed",
+  "verdict": "right",
   "note": "same as round 2",
   "file": "clips/cart-mass/text_omni_r3.mp4"
  },
