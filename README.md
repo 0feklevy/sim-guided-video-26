@@ -2,7 +2,7 @@
 
 Supplementary material for the manuscript "A Simulation Is Worth a Thousand Prompts: A Technological Solution for Using AI-Generated Video in Physics Teaching" (under review).
 
-Ofek Levy and Yossi Ben-Zion, Department of Physics, Bar-Ilan University, Ramat Gan, Israel. Corresponding author: benzioy@biu.ac.il
+Ofek Levy, Department of Physics, The Open University of Israel, Raanana, Israel. Yossi Ben-Zion, Department of Physics, Bar-Ilan University, Ramat Gan, Israel. Corresponding author: benzioy@biu.ac.il
 
 The study asks whether current video generators film the true outcome of five classroom mechanics demonstrations (four with a counter-intuitive outcome, one control). Three models made each scene three times from a text prompt alone and three times with a plain simulation clip attached as a motion reference: 90 generated clips. The two authors judged each clip as right, right with a flaw, or wrong, each working alone, in random order and without being told how the clip was made. The verdicts in this repository are the joint ones, agreed after the independent round.
 
