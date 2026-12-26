@@ -1,34 +1,10 @@
-"""Fig. 6 builder: what people predicted, next to what the video models filmed.
-
-Rebuild everything from fresh questionnaire data (one command):
-    /usr/bin/python3 "figures/fig6-src/build.py"            # interim, live data
-    /usr/bin/python3 "figures/fig6-src/build.py" --final    # after the questionnaire closed (21 Dec 2026, evening)
-    /usr/bin/python3 "figures/fig6-src/build.py" --offline  # redraw from the saved data.json, no fetch
-
-It fetches the public RPC pq_public (the anon key is read from the public stats page), saves data.json,
-and writes ../fig6-people.svg/.png/.pdf, ../fig6-caption.txt and the "Human predictions" block of
-../../index.html (between the fig6 markers). Video counts come from ../../data/scores.json
-(right outcome = right + right with a flaw, 9 clips per system and condition)."""
-import json, os, re, sys, urllib.request
+"""Rebuild Figure 6 and the site from the paper's fixed sample with --offline."""
+import json, os, re, sys
 from datetime import datetime, timezone
 from kit import SVG, render, width, W, SM, LG, LEAD, INK, GREY, LINE, BAD
 
 S = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(S); ROOT = os.path.dirname(OUT)
-STATS = 'https://science-of-awe.com/physics-quiz/stats/'
-RPC = 'https://kodecckoxpregeniyhnw.supabase.co/rest/v1/rpc/pq_public'
-FINAL = '--final' in sys.argv
-
-# ---------------------------------------------------------------- data
-def fetch():
-    page = urllib.request.urlopen(urllib.request.Request(STATS, headers={'User-Agent': 'fig6-build'}), timeout=30).read().decode()
-    key = re.search(r"KEY\s*=\s*['\"]([^'\"]+)['\"]", page).group(1)
-    req = urllib.request.Request(RPC, data=b'{}', method='POST',
-                                 headers={'apikey': key, 'Authorization': f'Bearer {key}', 'Content-Type': 'application/json'})
-    d = json.loads(urllib.request.urlopen(req, timeout=30).read())
-    d['_fetched'] = datetime.now(timezone.utc).isoformat(timespec='seconds')
-    json.dump(d, open(f'{S}/data.json', 'w'), indent=1, sort_keys=True)
-    return d
-
+FINAL = True
 # data.json is the frozen data set of the paper (24 December 2026), so never fetch over it
 if '--offline' not in sys.argv: sys.exit('Use --offline: data.json is the frozen data set of the paper.')
 D = json.load(open(f'{S}/data.json'))
@@ -169,7 +145,8 @@ block = f'''<!-- fig6:start (written by figures/fig6-src/build.py) -->
 <section class="humans" id="human-predictions" aria-labelledby="humans-h">
 <h2 id="humans-h">Human predictions</h2>
 <div class="prose"><p>We asked people to predict the same five demonstrations, each before any outcome was shown. Where the models fail from text alone, people often choose the same wrong outcome: the dropped ball landing first, and a loop started level with its top.</p>
-<p class="qlinks"><a href="https://science-of-awe.com/physics-quiz/">The questionnaire</a> and its <a href="https://science-of-awe.com/physics-quiz/stats/">live results</a>, {state}.</p></div>
+<p>Of the 214 participants, 141 (66%) had taken a physics course that included mechanics and 73 had not. The mean scores were 3.02 and 2.60 out of 5, respectively.</p>
+<p class="qlinks"><a href="figures/fig6-src/data.json">Questionnaire results, 19 to 24 December 2026</a></p></div>
 <figure class="fig6" id="figure-6"><div class="plate" tabindex="0" role="region" aria-label="Figure 6"><a href="figures/fig6-people.png?v={v}"><img src="figures/fig6-people.png?v={v}" width="2400" height="{round(H * 2400 / W)}" alt="Five rows, one per demonstration. Panel a shows how {N} people split between the answers. Panel b compares the share of people with the right answer to the number of 9 video clips with the right outcome, from text alone and with the simulation." loading="lazy" decoding="async"></a></div>
 <figcaption><b>{esc(title)}</b> {esc(body)} <span class="tools"><a href="figures/fig6-people.pdf">PDF</a><a href="figures/fig6-people.svg">SVG</a><a href="figures/fig6-src/data.json">Data</a></span></figcaption></figure>
 </section>
